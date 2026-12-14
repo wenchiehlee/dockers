@@ -15,8 +15,8 @@ This published catalog refreshes tags, image sizes, architectures, pull counts, 
 | Image | Category | Recommended Tag | Size | Architecture | Pulls | Last Updated | Links |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | **`synology-photo-tagger`** | Machine learning & AI | [`v0.3.12`](#synology-photo-tagger) | ~114 MB | `amd64`, `arm64` | 2,960+ | 2026-10-26 | [Docker Hub](https://hub.docker.com/r/wenchiehlee1020/synology-photo-tagger) · [GitHub](https://github.com/ZhongZheng782/Synology-Photo-Tagger) · [Docs](https://zhongzheng782.github.io/Synology-Photo-Tagger/) |
-| **`llm-cli-api-server`** | Machine learning & AI | [`v1.3.2`](#llm-cli-api-server) | ~1.29 GB | `amd64` | 560+ | 2026-10-26 | [Docker Hub](https://hub.docker.com/r/wenchiehlee1020/llm-cli-api-server) |
-| **`chromium`** | Networking & Browser | [`v1.0.0`](#chromium) | ~1.18 GB | `amd64` | 170+ | 2026-10-11 | [Docker Hub](https://hub.docker.com/r/wenchiehlee1020/chromium) |
+| **`llm-cli-api-server`** | Machine learning & AI | [`v1.3.2`](#llm-cli-api-server) | ~1.29 GB | `amd64` | 560+ | 2026-10-26 | [Docker Hub](https://hub.docker.com/r/wenchiehlee1020/llm-cli-api-server) · [GitHub](https://github.com/ZhongZheng782/Llm-Cli-APIServer) · [Docs](https://github.com/ZhongZheng782/Llm-Cli-APIServer/blob/main/docs/README.md) |
+| **`chromium`** | Networking & Browser | [`v1.0.0`](#chromium) | ~1.18 GB | `amd64` | 170+ | 2026-10-11 | [Docker Hub](https://hub.docker.com/r/wenchiehlee1020/chromium) · [GitHub](https://github.com/wenchiehlee/chromium) · [Docs](https://github.com/wenchiehlee/chromium#readme) |
 
 ---
 
@@ -72,6 +72,8 @@ Automated bridge server enabling execution and proxying of LLM CLI tooling (`cod
 - **Total pulls:** 560+
 - **Latest update:** 2026-10-26
 - **Docker Hub:** [wenchiehlee1020/llm-cli-api-server](https://hub.docker.com/r/wenchiehlee1020/llm-cli-api-server)
+- **Source code:** [GitHub](https://github.com/ZhongZheng782/Llm-Cli-APIServer) (private; access required)
+- **Documentation:** [Docs](https://github.com/ZhongZheng782/Llm-Cli-APIServer/blob/main/docs/README.md) (private; access required)
 
 #### Quickstart
 
@@ -105,6 +107,8 @@ A production-ready headless/desktop Chromium container optimized for scraping, a
 - **Total pulls:** 170+
 - **Latest update:** 2026-10-11
 - **Docker Hub:** [wenchiehlee1020/chromium](https://hub.docker.com/r/wenchiehlee1020/chromium)
+- **Source code:** [GitHub](https://github.com/wenchiehlee/chromium)
+- **Documentation:** [Docs](https://github.com/wenchiehlee/chromium#readme)
 
 #### Quickstart
 
